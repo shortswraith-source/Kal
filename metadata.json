@@ -1,0 +1,6 @@
+{
+  "name": "IRON VEIL",
+  "description": "Next-generation tactical military FPS with PBR materials, real-time soft shadows, planar reflections, volumetric fog, spatial 3D audio, dynamic destruction, male and female operators, and locked 60 FPS combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">IRON VEIL</string>
+    <string name="tagline">NEXT-GEN TACTICAL OPS</string>
+    <string name="btn_deploy">DEPLOY</string>
+    <string name="btn_campaign">CAMPAIGN</string>
+    <string name="btn_multiplayer">SKIRMISH</string>
+    <string name="btn_armory">ARMORY</string>
+    <string name="btn_settings">GRAPHICS</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_restart">REDEPLOY</string>
+    <string name="btn_main_menu">EXFIL MENU</string>
+    <string name="btn_back">BACK</string>
+    <string name="hud_paused">PAUSED</string>
+    <string name="hud_victory">MISSION COMPLETE</string>
+    <string name="hud_defeat">KIA - SQUAD DOWN</string>
+    <string name="hud_reload">RELOAD</string>
+    <string name="hud_fire">FIRE</string>
+    <string name="hud_ads">ADS</string>
+    <string name="hud_grenade">FRAG</string>
+    <string name="hud_crouch">CROUCH</string>
+    <string name="hud_jump">JUMP</string>
+    <string name="hud_sprint">SPRINT</string>
+    <string name="hud_inspect">INSPECT</string>
+    <string name="hud_swap">SWAP</string>
+    <string name="hud_melee">BASH</string>
+    <string name="hud_interact">SECURE</string>
+</resources>
